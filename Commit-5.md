@@ -1,0 +1,1 @@
+se inicia la investigación de insertar imágenes en el canva, se crea el JPanel que será el canva que aloje la paleta de compuertas lógicas y se dan sus atributos, como su borde y color 
