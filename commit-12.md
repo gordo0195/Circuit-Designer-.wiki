@@ -1,0 +1,1 @@
+se implementa el evento MouseReleased pero esta vez con las instrucciones dentro de si para generar un punto, crear la etiqueta y en ese mismo momento, mediante TransferHandler se valla a copiar e insertar en esa etiqueta temporal el icono que se selecciona de la paleta, el editor no marca errores pero el evento no se ejecuta de manera adecuada.
