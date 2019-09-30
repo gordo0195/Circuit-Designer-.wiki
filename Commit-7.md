@@ -1,0 +1,1 @@
+Se meten las imágenes dentro de las etiquetas y se les da su tamaño y su acomodo, el cual se distorsiona mucho y se opta por utilizar una alineación predefinida para evitar esa distorsión a la hora de compilar
