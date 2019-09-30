@@ -1,0 +1,1 @@
+se crea el MouseListener necesario para arrastrar y soltar de manera aparte ya que los generados por el editor presentan problemas a la hora de compilar, surge un error de NullPointerException que será sujeto a revisión en las próximas horas 
