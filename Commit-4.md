@@ -1,0 +1,1 @@
+en este commit se estiliza las ventana de Info_Window dándole la forma y atributos a su botón, el color del JPanel de fondo y el texto, así como el cuadro de texto que lo contiene.
