@@ -1,0 +1,2 @@
+Se investiga el evento MouseReleased que nos va a permitir ejecutar la acción requerida al soltar el botón del mouse.
+se da con la creación de un punto de tipo Point por lo que se apendan las bibliotecas necesarias y se va documentando a la vez 
